@@ -19,8 +19,8 @@
 
 单个文件：
 
-    gcc first.c -o first.exe
-    ./first.exe
+    gcc basic/first.c -o basic/first.exe
+    ./basic/first.exe
 
 调试版必须带 -g，否则断点位置对不上：
 
